@@ -1,0 +1,22 @@
+/* Sidebar selectors come directly from the supplied Zhihu HTML.
+   CSS applies to existing and newly rendered cards without JS classification.
+   Never target the whole sidebar, the sticky wrapper, or hashed css-* classes. */
+html[data-zf-enabled="true"][data-zf-hide-sidebar-hot="true"] .HotSearchCard {
+  display: none !important;
+}
+
+html[data-zf-enabled="true"][data-zf-hide-creator="true"] [data-tshape-right-sidebar="true"] .CreatorEntrance[aria-label="创作中心卡片"],
+html[data-zf-enabled="true"][data-zf-hide-creator="true"] [data-za-detail-view-path-module="RightSideBar"] .CreatorEntrance[aria-label="创作中心卡片"] {
+  display: none !important;
+}
+
+/* Working search/nav features keep their existing local markers. */
+/* The recommendation feed and WriteArea are separate siblings. */
+html[data-zf-enabled="true"][data-zf-quiet-recommend="true"] .Topstory-mainColumnCard:has(.Topstory-recommend),
+html[data-zf-enabled="true"][data-zf-quiet-recommend="true"] .Topstory-recommend {
+  display: none !important;
+}
+
+html[data-zf-enabled="true"] [data-zf-hidden] {
+  display: none !important;
+}

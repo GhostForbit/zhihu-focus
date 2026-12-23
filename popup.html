@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>知乎清静</title>
+  <link rel="stylesheet" href="popup.css">
+  <script src="shared.js" defer></script>
+  <script src="popup.js" defer></script>
+</head>
+<body>
+  <header class="brand">
+    <img src="icons/48.png" width="38" height="38" alt="">
+    <div><h1>知乎清静<span>个人版 1.1.1</span></h1><p>把注意力，留给自己的问题。</p></div>
+  </header>
+  <main>
+    <label class="master row" for="enabled">
+      <span><strong>清静模式</strong><small id="mode-text">正在读取设置…</small></span>
+      <input type="checkbox" id="enabled" role="switch" disabled><span class="switch" aria-hidden="true"></span>
+    </label>
+    <fieldset id="features" disabled>
+      <legend class="sr-only">个性化隐藏设置</legend>
+      <section aria-labelledby="basic-heading">
+        <h2 id="basic-heading">少一点热点</h2>
+        <label class="row" for="hideSidebarHot"><span><strong>右侧热搜</strong><small>隐藏首页、搜索页的「大家都在搜」</small></span><input id="hideSidebarHot" type="checkbox" role="switch"><span class="switch" aria-hidden="true"></span></label>
+        <label class="row" for="hideSearchDiscovery"><span><strong>搜索发现</strong><small>隐藏下拉热词，保留历史和输入建议</small></span><input id="hideSearchDiscovery" type="checkbox" role="switch"><span class="switch" aria-hidden="true"></span></label>
+        <label class="row" for="neutralSearch"><span><strong>干净的搜索框</strong><small>移除热词占位，空白搜索不跳转热点</small></span><input id="neutralSearch" type="checkbox" role="switch"><span class="switch" aria-hidden="true"></span></label>
+      </section>
+      <section aria-labelledby="recommend-heading">
+        <h2 id="recommend-heading">少一点推荐</h2>
+        <label class="row" for="quietRecommend"><span><strong>推荐页只留发帖栏</strong><small>仅推荐页：隐藏推荐内容及右侧盐言作者、付费咨询／知学堂、推荐关注</small></span><input id="quietRecommend" type="checkbox" role="switch"><span class="switch" aria-hidden="true"></span></label>
+      </section>
+      <details>
+        <summary>再少一点干扰 <span>可选</span></summary>
+        <div class="optional">
+          <label class="row" for="hideHotNav"><span><strong>隐藏顶部「热榜」</strong><small>仍可通过原网址访问热榜</small></span><input id="hideHotNav" type="checkbox" role="switch"><span class="switch" aria-hidden="true"></span></label>
+          <label class="row" for="hideAiNav"><span><strong>隐藏 AI 入口</strong><small>仅顶部 AI Works、直答入口</small></span><input id="hideAiNav" type="checkbox" role="switch"><span class="switch" aria-hidden="true"></span></label>
+          <label class="row" for="hideCreator"><span><strong>隐藏创作中心卡片</strong><small>仅部分页面的「创作中心」侧栏卡片；不含盐言作者平台和顶部发帖栏</small></span><input id="hideCreator" type="checkbox" role="switch"><span class="switch" aria-hidden="true"></span></label>
+        </div>
+      </details>
+    </fieldset>
+    <p class="notice">只整理页面显示，不改变推荐算法。</p>
+    <p class="page-status" id="page-status" role="status" aria-live="polite">正在检查当前页连接…</p>
+    <p class="status" id="status" role="status" aria-live="polite">正在读取本机设置…</p>
+  </main>
+  <footer><span>仅本机保存 · 无数据上传</span><button id="reset" type="button" disabled>恢复默认</button></footer>
+</body>
+</html>
